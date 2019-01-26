@@ -3,4 +3,4 @@
 What format is this?
 
 ## header
-[another-wiki-page#header-1](another-wiki-page#header-1)
+[another wiki page#header-1](another-wiki-page#header-1)
